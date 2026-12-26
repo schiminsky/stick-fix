@@ -1,0 +1,21 @@
+# build
+build/
+out/
+*.elf
+*.nso
+*.npdm
+*.nacp
+*.nro
+*.lst
+*.map
+*.o
+*.d
+tests/replay
+tests/replay.exe
+
+# pacote gerado (vai nas releases)
+dist/
+*.zip
+
+# exemplo do libnx que nao faz parte do projeto
+notification-led/
